@@ -150,6 +150,8 @@ The script generates:
 
 - A histogram of synthetic latency values (Fig. 10 in the accompanying paper).
 - Four Q-Q plots using assumed shifts of 4.0, 4.5, 5.0, and 5.5 ms (Fig. 11).
+- Calculates R² over the central quantile range (z_i ∈ [-2, 2]) according to criterion (3) for Fig. 11.
+- Performs Monte Carlo validation (N_MC = 1,000 runs, N = 10,000 samples per run), as described in Section 5.2 of the accompanying paper.
 
 The fixed random seed ensures that the same synthetic dataset can be generated repeatedly.
 
